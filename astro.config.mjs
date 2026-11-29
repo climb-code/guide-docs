@@ -210,6 +210,10 @@ export default defineConfig({
               link: "/css/css-units-sizing",
             },
             {
+              label: "CSS Values, Data Types and Global Keywords",
+              link: "/css/css-values-data-types",
+            },
+            {
               label: "CSS Intrinsic Sizing",
               link: "/css/css-intrinsic-sizing",
             },
