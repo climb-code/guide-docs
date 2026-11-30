@@ -3,7 +3,6 @@ title: Getting Started with Express.js
 description: Learn how to set up an Express.js project and create your first web server.
 ---
 
-# Getting Started with Express.js
 
 Before you can start building with Express.js, you'll need to make sure your environment is properly set up and you understand the basic process of creating an Express server.
 

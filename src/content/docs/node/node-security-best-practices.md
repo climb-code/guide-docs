@@ -3,7 +3,6 @@ title: Security Best Practices
 description: Essential tips to keep your Node.js applications secure.
 ---
 
-# Security Best Practices
 
 Security should never be an afterthought. Here are the top practices for securing your Node.js apps.
 

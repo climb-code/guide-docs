@@ -3,7 +3,6 @@ title: Testing in Node.js
 description: Learn how to test your Node.js applications and Express APIs using Jest and Supertest.
 ---
 
-# Testing in Node.js
 
 Testing is crucial for building reliable and maintainable applications. In Node.js, [Jest](https://jestjs.io/) is the most popular testing framework due to its simplicity and powerful features.
 

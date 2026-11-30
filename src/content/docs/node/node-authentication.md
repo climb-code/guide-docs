@@ -3,7 +3,6 @@ title: Authentication in Node.js
 description: Implementing secure authentication using JWT and Passport.js.
 ---
 
-# Authentication in Node.js
 
 Authentication is the process of verifying who a user is. In modern Node.js applications, JSON Web Tokens (JWT) are commonly used for stateless authentication.
 

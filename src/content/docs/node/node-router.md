@@ -3,7 +3,6 @@ title: Node.js Router
 description: A guide to routing in Node.js
 ---
 
-# Node.js Router
 
 In Node.js web applications, routing refers to determining how an application responds to a client request to a particular endpoint, which is a URI (or path) and a specific HTTP request method (GET, POST, and so on).
 

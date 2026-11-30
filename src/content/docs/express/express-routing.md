@@ -3,7 +3,6 @@ title: Routing in Express.js
 description: Learn how to define and use routes in your Express.js application to handle various HTTP requests.
 ---
 
-# Routing in Express.js
 
 Routing refers to how an application's endpoints (URIs) respond to client requests. In Express, routing is managed primarily through the `app` object or via the `express.Router` class.
 

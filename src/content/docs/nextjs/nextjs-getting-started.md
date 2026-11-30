@@ -3,7 +3,6 @@ title: Getting Started & Setup
 description: Learn how to set up a Next.js project and understand the directory structure of the App Router.
 ---
 
-# Getting Started & Setup
 
 Before you start building with Next.js, you'll need to set up your development environment, initialize a new project, and understand how Next.js organizes its files.
 

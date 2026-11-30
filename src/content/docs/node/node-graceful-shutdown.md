@@ -3,7 +3,6 @@ title: Graceful Shutdown
 description: How to stop your Node.js application cleanly.
 ---
 
-# Graceful Shutdown
 
 A graceful shutdown is the process of stopping a Node.js application while ensuring that all currently active requests are completed, database connections are closed, and other resources are released properly.
 

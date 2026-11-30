@@ -3,7 +3,6 @@ title: Crypto & Security
 description: Using the built-in crypto module for hashing and encryption.
 ---
 
-# Crypto & Security
 
 Node.js provides a powerful built-in `crypto` module that includes a set of wrappers for OpenSSL's hash, HMAC, cipher, decipher, sign, and verify functions.
 

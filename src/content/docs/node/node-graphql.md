@@ -3,7 +3,6 @@ title: "GraphQL in Node.js"
 description: "A comprehensive guide to understanding and implementing GraphQL APIs in Node.js."
 ---
 
-# GraphQL in Node.js
 
 GraphQL is an open-source data query and manipulation language for APIs, and a runtime for fulfilling those queries with existing data. Developed by Facebook, it provides an efficient, powerful, and flexible alternative to REST.
 

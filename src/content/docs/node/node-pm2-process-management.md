@@ -3,7 +3,6 @@ title: Process Management with PM2
 description: Starting, scaling, and managing Node.js applications in production using PM2.
 ---
 
-# Process Management with PM2
 
 While `node app.js` is fine for development, production environments require a process manager to keep the application running continuously, automatically restart it upon crashes, and manage logs. [PM2](https://pm2.keymetrics.io/) is the industry standard for this.
 

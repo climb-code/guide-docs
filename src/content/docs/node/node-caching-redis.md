@@ -3,7 +3,6 @@ title: Caching with Redis
 description: Optimizing Node.js APIs by implementing Redis for in-memory caching.
 ---
 
-# Caching with Redis
 
 Caching is a strategy to improve performance by storing frequently accessed data in a fast, temporary storage layer (like memory) rather than fetching it from a slower database or external API on every request.
 

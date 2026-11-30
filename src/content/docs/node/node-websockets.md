@@ -3,7 +3,6 @@ title: WebSockets & Real-time Communication
 description: Learn how to implement real-time, bi-directional communication in Node.js using Socket.io.
 ---
 
-# WebSockets & Real-time Communication
 
 WebSockets provide a persistent connection between a client and a server that both parties can use to start sending data at any time. This is essential for features like chat applications, live notifications, and real-time dashboards.
 

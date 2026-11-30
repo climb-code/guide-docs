@@ -3,7 +3,6 @@ title: Path & OS Modules
 description: Understanding the built-in Path and OS modules in Node.js.
 ---
 
-# Path & OS Modules
 
 Node.js comes with built-in modules to help you interact with the file system and the operating system.
 

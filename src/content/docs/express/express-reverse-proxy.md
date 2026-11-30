@@ -3,7 +3,6 @@ title: Express.js behind Reverse Proxies
 description: Learn how to configure your Express.js application correctly when deployed behind reverse proxies like Nginx, HAProxy, AWS ELB, or Cloudflare.
 ---
 
-# Express.js behind Reverse Proxies
 
 When deploying an Express.js application to production, it is standard practice to run it behind a reverse proxy (such as **Nginx**, **HAProxy**, **AWS Application Load Balancer (ALB)**, or **Cloudflare**). 
 

@@ -1,6 +1,6 @@
 ---
 title: CSS Field Sizing
-description: Let text inputs and textareas size themselves to their content with field-sizing: content.
+description: "Let text inputs and textareas size themselves to their content with field-sizing: content."
 ---
 
 Form controls normally start with a browser-defined size. `field-sizing: content` lets certain controls grow or shrink to fit their content, which can reduce extra empty space in short fields.

@@ -3,7 +3,6 @@ title: Environment Variables & Configuration
 description: Managing application settings and secrets using environment variables in Node.js.
 ---
 
-# Environment Variables & Configuration
 
 Environment variables allow you to separate your application's code from its configuration. This is essential for managing secrets (like API keys) and changing settings based on the environment (development, staging, production).
 

@@ -3,7 +3,6 @@ title: Databases & Performance
 description: Connecting to databases and optimizing your Node.js application.
 ---
 
-# Databases & Performance
 
 ## 1. Working with Databases
 Node.js works perfectly with both SQL and NoSQL databases.

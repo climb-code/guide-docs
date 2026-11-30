@@ -3,7 +3,6 @@ title: Streams & Buffers
 description: Handling large data efficiently with Streams and Buffers in Node.js.
 ---
 
-# Streams & Buffers
 
 When working with large files or network data, you don't want to load everything into memory at once. That's where Streams and Buffers come in.
 

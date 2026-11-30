@@ -3,7 +3,6 @@ title: MVC Architecture in Node.js
 description: A guide to understanding and implementing the Model-View-Controller (MVC) pattern in Node.js applications.
 ---
 
-# MVC Architecture in Node.js
 
 The Model-View-Controller (MVC) is a software design pattern commonly used for developing user interfaces that divides the related program logic into three interconnected elements. It separates the internal representations of information from the ways information is presented to and accepted from the user.
 

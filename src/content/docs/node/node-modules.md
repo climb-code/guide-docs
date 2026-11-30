@@ -3,7 +3,6 @@ title: Node.js Modules System
 description: Understanding CommonJS and ES Modules in Node.js.
 ---
 
-# Node.js Modules System
 
 In Node.js, every file is treated as a module. This allows you to organize your code into small, reusable pieces.
 

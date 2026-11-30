@@ -3,7 +3,6 @@ title: HTTPS and SSL Configuration in Express.js
 description: Learn how to configure your Express.js application to serve traffic over secure HTTPS using SSL/TLS certificates.
 ---
 
-# HTTPS and SSL Configuration in Express.js
 
 Serving your application over HTTPS (Hypertext Transfer Protocol Secure) encrypts the communication between the client and the server, protecting sensitive data such as passwords, personal details, and credit card numbers from eavesdropping or modification.
 

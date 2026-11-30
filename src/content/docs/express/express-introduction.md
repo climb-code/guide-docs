@@ -3,7 +3,6 @@ title: Introduction to Express.js
 description: An overview of Express.js, what it is, and the topics we will cover in this guide.
 ---
 
-# Introduction to Express.js
 
 Express.js is a minimal, fast, and flexible Node.js web application framework that provides a robust set of features for building web and mobile applications. It is the de facto standard server framework for Node.js.
 

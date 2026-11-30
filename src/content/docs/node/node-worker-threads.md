@@ -3,7 +3,6 @@ title: Worker Threads & Child Processes
 description: Learn how to handle multi-threading and external scripts in Node.js.
 ---
 
-# Worker Threads & Child Processes
 
 Since Node.js is single-threaded, we use these modules to perform heavy tasks without blocking the main event loop.
 

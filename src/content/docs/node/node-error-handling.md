@@ -3,7 +3,6 @@ title: Error Handling
 description: Professional strategies for managing errors and preventing crashes.
 ---
 
-# Error Handling
 
 Proper error handling is what separates a beginner script from a professional application.
 
