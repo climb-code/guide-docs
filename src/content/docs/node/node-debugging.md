@@ -3,7 +3,6 @@ title: Debugging & Diagnostics
 description: Tools and techniques for finding bugs and performance bottlenecks in Node.js.
 ---
 
-# Debugging & Diagnostics
 
 Debugging is the process of identifying and resolving issues within your code. Node.js provides several built-in tools and third-party libraries to help you diagnose problems.
 

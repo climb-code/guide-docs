@@ -3,7 +3,6 @@ title: Destructuring in JavaScript
 description: Learn about destructuring assignment in JavaScript - a powerful syntax for unpacking values from arrays and properties from objects into distinct variables.
 ---
 
-# Destructuring in JavaScript
 
 Destructuring is a convenient way of extracting multiple values from data stored in arrays or objects. It allows you to unpack values from arrays or properties from objects into distinct variables, making your code cleaner and more readable.
 

@@ -3,7 +3,6 @@ title: Serving Static Files in Express
 description: Learn how to serve static assets such as images, CSS, and JavaScript files using the express.static middleware.
 ---
 
-# Serving Static Files in Express
 
 To serve static files such as images, CSS files, and JavaScript files, Express.js provides a built-in middleware function: `express.static`.
 

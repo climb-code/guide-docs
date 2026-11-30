@@ -1676,6 +1676,16 @@ export default defineConfig({
         },
 
         {
+          label: "Nginx",
+          items: [
+            {
+              label: "Day 1: What Is Nginx?",
+              link: "/nginx/day-01-what-is-nginx",
+            },
+          ],
+        },
+
+        {
           label: "Tips and Tools",
           items: [
             {

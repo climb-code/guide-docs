@@ -3,7 +3,6 @@ title: Asynchronous Programming
 description: Deep dive into Promises and Async/Await in Node.js.
 ---
 
-# Asynchronous Programming
 
 Node.js is asynchronous by nature, which means it doesn't wait for I/O operations (like reading a file or a database) to complete before moving to the next task.
 

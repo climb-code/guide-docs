@@ -3,7 +3,6 @@ title: Process & Signals
 description: Deep dive into the Node.js process object and handling system signals.
 ---
 
-# Process & Signals
 
 The `process` object in Node.js is a global object that provides information about, and control over, the current Node.js process. As a global, it is always available to Node.js applications without using `require()`.
 

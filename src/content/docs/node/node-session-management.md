@@ -3,7 +3,6 @@ title: Session Management & Cookies
 description: Implementing traditional cookie-based sessions in Node.js applications.
 ---
 
-# Session Management & Cookies
 
 While JSON Web Tokens (JWT) are popular for modern APIs, traditional Session/Cookie-based authentication is still the standard approach for server-rendered web applications.
 

@@ -3,7 +3,6 @@ title: Node.js Event Loop
 description: Understanding the heart of Node.js - how it handles asynchronous operations.
 ---
 
-# Node.js Event Loop
 
 The Event Loop is what allows Node.js to perform non-blocking I/O operations, despite JavaScript being single-threaded.
 

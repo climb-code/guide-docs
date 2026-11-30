@@ -3,7 +3,6 @@ title: HTTP Module
 description: Build a simple web server using Node.js built-in HTTP module.
 ---
 
-# HTTP Module
 
 The `http` module allows Node.js to transfer data over the Hyper Text Transfer Protocol (HTTP). It can be used to create a web server.
 

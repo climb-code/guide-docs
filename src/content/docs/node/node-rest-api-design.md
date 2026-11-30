@@ -3,7 +3,6 @@ title: REST API Design Best Practices
 description: Key principles and conventions for building clean and predictable RESTful APIs.
 ---
 
-# REST API Design Best Practices
 
 Representational State Transfer (REST) provides a standard set of rules to build predictable web APIs. When building APIs in Node.js, adhering to these conventions makes your API much easier for frontend developers and other services to consume.
 
