@@ -1682,6 +1682,10 @@ export default defineConfig({
               label: "Day 1: What Is Nginx?",
               link: "/nginx/day-01-what-is-nginx",
             },
+            {
+              label: "Day 2: Install Nginx and Check Its Status",
+              link: "/nginx/day-02-install-and-check-status",
+            },
           ],
         },
 
