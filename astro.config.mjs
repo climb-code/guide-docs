@@ -1686,6 +1686,10 @@ export default defineConfig({
               label: "Day 2: Install Nginx and Check Its Status",
               link: "/nginx/day-02-install-and-check-status",
             },
+            {
+              label: "Day 3: Nginx Files and Configuration Structure",
+              link: "/nginx/day-03-files-and-configuration",
+            },
           ],
         },
 
