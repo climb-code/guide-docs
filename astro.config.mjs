@@ -1690,6 +1690,10 @@ export default defineConfig({
               label: "Day 3: Nginx Files and Configuration Structure",
               link: "/nginx/day-03-files-and-configuration",
             },
+            {
+              label: "Day 4: Server Blocks and Your First Website",
+              link: "/nginx/day-04-server-block-basic-site",
+            },
           ],
         },
 
