@@ -1694,6 +1694,10 @@ export default defineConfig({
               label: "Day 4: Server Blocks and Your First Website",
               link: "/nginx/day-04-server-block-basic-site",
             },
+            {
+              label: "Day 5: Domains, DNS, and server_name",
+              link: "/nginx/day-05-domains-dns-server-name",
+            },
           ],
         },
 
