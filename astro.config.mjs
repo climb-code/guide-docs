@@ -1698,6 +1698,10 @@ export default defineConfig({
               label: "Day 5: Domains, DNS, and server_name",
               link: "/nginx/day-05-domains-dns-server-name",
             },
+            {
+              label: "Day 6: How Nginx Chooses a Server Block",
+              link: "/nginx/day-06-how-nginx-chooses-server",
+            },
           ],
         },
 
