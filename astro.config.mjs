@@ -1702,6 +1702,10 @@ export default defineConfig({
               label: "Day 6: How Nginx Chooses a Server Block",
               link: "/nginx/day-06-how-nginx-chooses-server",
             },
+            {
+              label: "Day 7: Serving Static Files",
+              link: "/nginx/day-07-serving-static-files",
+            },
           ],
         },
 
