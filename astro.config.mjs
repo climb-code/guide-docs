@@ -1706,6 +1706,10 @@ export default defineConfig({
               label: "Day 7: Serving Static Files",
               link: "/nginx/day-07-serving-static-files",
             },
+            {
+              label: "Day 8: Location Rules and URL Matching",
+              link: "/nginx/day-08-location-rules-url-matching",
+            },
           ],
         },
 
