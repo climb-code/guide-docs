@@ -1714,6 +1714,10 @@ export default defineConfig({
               label: "Day 9: Access Logs and Error Logs",
               link: "/nginx/day-09-access-and-error-logs",
             },
+            {
+              label: "Day 10: Manage Nginx",
+              link: "/nginx/day-10-manage-nginx-service",
+            },
           ],
         },
 
