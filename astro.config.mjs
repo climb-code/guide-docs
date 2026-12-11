@@ -1710,6 +1710,10 @@ export default defineConfig({
               label: "Day 8: Location Rules and URL Matching",
               link: "/nginx/day-08-location-rules-url-matching",
             },
+            {
+              label: "Day 9: Access Logs and Error Logs",
+              link: "/nginx/day-09-access-and-error-logs",
+            },
           ],
         },
 
