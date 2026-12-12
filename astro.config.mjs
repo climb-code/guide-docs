@@ -1718,6 +1718,10 @@ export default defineConfig({
               label: "Day 10: Manage Nginx",
               link: "/nginx/day-10-manage-nginx-service",
             },
+            {
+              label: "Day 12: Proxy Settings and Forwarded Headers",
+              link: "/nginx/day-12-proxy-headers",
+            },
           ],
         },
 
