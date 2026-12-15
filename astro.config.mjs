@@ -1726,6 +1726,10 @@ export default defineConfig({
               label: "Day 13: Load Balancing",
               link: "/nginx/day-13-load-balancing",
             },
+            {
+              label: "Day 14: HTTPS and TLS Certificates",
+              link: "/nginx/day-14-https-tls-certificates",
+            },
           ],
         },
 
