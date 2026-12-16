@@ -1719,6 +1719,10 @@ export default defineConfig({
               link: "/nginx/day-10-manage-nginx-service",
             },
             {
+              label: "Day 11: Reverse Proxy Basics",
+              link: "/nginx/day-11-reverse-proxy-basics",
+            },
+            {
               label: "Day 12: Proxy Settings and Forwarded Headers",
               link: "/nginx/day-12-proxy-headers",
             },
@@ -1729,6 +1733,18 @@ export default defineConfig({
             {
               label: "Day 14: HTTPS and TLS Certificates",
               link: "/nginx/day-14-https-tls-certificates",
+            },
+            {
+              label: "Day 15: HTTP to HTTPS Redirects",
+              link: "/nginx/day-15-http-to-https-redirects",
+            },
+            {
+              label: "Day 16: Reverse Proxy Caching",
+              link: "/nginx/day-16-reverse-proxy-caching",
+            },
+            {
+              label: "Day 17: gzip Response Compression",
+              link: "/nginx/day-17-gzip-response-compression",
             },
           ],
         },
