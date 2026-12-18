@@ -1746,6 +1746,10 @@ export default defineConfig({
               label: "Day 17: gzip Response Compression",
               link: "/nginx/day-17-gzip-response-compression",
             },
+            {
+              label: "Day 18: Rate Limiting Requests",
+              link: "/nginx/day-18-rate-limiting",
+            },
           ],
         },
 
