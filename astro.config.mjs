@@ -1750,6 +1750,10 @@ export default defineConfig({
               label: "Day 18: Rate Limiting Requests",
               link: "/nginx/day-18-rate-limiting",
             },
+            {
+              label: "Day 19: WebSocket Proxying",
+              link: "/nginx/day-19-websocket-proxying",
+            },
           ],
         },
 
