@@ -1754,6 +1754,10 @@ export default defineConfig({
               label: "Day 19: WebSocket Proxying",
               link: "/nginx/day-19-websocket-proxying",
             },
+            {
+              label: "Day 20: Proxy Timeouts and Buffering",
+              link: "/nginx/day-20-proxy-timeouts-and-buffering",
+            },
           ],
         },
 
