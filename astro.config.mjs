@@ -1746,6 +1746,22 @@ export default defineConfig({
               label: "Day 17: gzip Response Compression",
               link: "/nginx/day-17-gzip-response-compression",
             },
+            {
+              label: "Day 18: Rate Limiting Requests",
+              link: "/nginx/day-18-rate-limiting",
+            },
+            {
+              label: "Day 19: WebSocket Proxying",
+              link: "/nginx/day-19-websocket-proxying",
+            },
+            {
+              label: "Day 20: Proxy Timeouts and Buffering",
+              link: "/nginx/day-20-proxy-timeouts-and-buffering",
+            },
+            {
+              label: "Day 21: Troubleshoot 502 and 504 Responses",
+              link: "/nginx/day-21-troubleshoot-502-and-504",
+            },
           ],
         },
 
