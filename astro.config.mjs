@@ -1762,6 +1762,10 @@ export default defineConfig({
               label: "Day 21: Troubleshoot 502 and 504 Responses",
               link: "/nginx/day-21-troubleshoot-502-and-504",
             },
+            {
+              label: "Day 22: Restrict Access with Nginx",
+              link: "/nginx/day-22-access-controls",
+            },
           ],
         },
 
