@@ -1766,6 +1766,10 @@ export default defineConfig({
               label: "Day 22: Restrict Access with Nginx",
               link: "/nginx/day-22-access-controls",
             },
+            {
+              label: "Day 23: Security Headers",
+              link: "/nginx/day-23-security-headers",
+            },
           ],
         },
 
